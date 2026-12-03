@@ -6,12 +6,12 @@
     "url": "https://github.com/xiaolai/claude-octopus",
     "source": "github"
   },
-  "version": "1.2.73",
+  "version": "1.2.74",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "claude-octopus",
-      "version": "1.2.73",
+      "version": "1.2.74",
       "transport": {
         "type": "stdio"
       },
